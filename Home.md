@@ -1,4 +1,4 @@
-![Water Tank](https://images.app.goo.gl/HewrGm954ZcpkNuMA)
+![Water Tank](https://www.hrgreen.com/wp-content/uploads/2022/03/HRG-Pasadena-water_0855-scaled-1.jpg)
 
 # Clown fish  Nemo
 
