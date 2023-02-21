@@ -1,6 +1,8 @@
 ## Python Programming for Water Resources Engineering and Research
 # Final Student Project: Automation of DVGW W300-1 compliant tank design
 ![Water Tank](https://www.hrgreen.com/wp-content/uploads/2022/03/HRG-Pasadena-water_0855-scaled-1.jpg)
+> Reference
+[HR Green - Choosing right water storage community important decision](https://www.hrgreen.com/blog/choosing-right-water-storage-community-important-decision/)
 
 ## Background
 
@@ -24,6 +26,3 @@ The code is divided into three parts, each one to calculate a criteria. At last,
 3. Create an Array of list with all Maximum water consumption from each year.
 4. Calculate maximum discharge in all these years, indicated as 'qdmax'
 5. The criteria-1 for capacity calculation shall be half of qdmax.
-
-> Reference
-[HR Green - Choosing right water storage community important decision](https://www.hrgreen.com/blog/choosing-right-water-storage-community-important-decision/)[1] 
