@@ -13,7 +13,12 @@ As the demand of an area can change with time the needed volume of a water tank 
 ## Python Coding
 ### The code is divided into three parts, each one to calculate a criteria. At last, the water tank capacity is the summation of all three criteria. The software library Panda is used to import the excel data and to imported data is handled as a Dataframe, which in-turn uses Numpy.
 
-_Calculation of Criteria-1:_
+ | Calculate Criteria-1 |
+ |-------------------------------------------:|
+ | Input:      | Excel sheets year 2014-2019  |
+ |-------------|-----------------------------:|
+ |Output:      | Criteria-1 = half of maximum discharge|
+
 https://github.com/DavidWAREM/Tank-Callculation/blob/74b91ba8ef6bdda234eab08cb95ee560278004be/Category.py#L18
 1. Import Raw Data from Excel Sheets using Pandas' Dataframe, Repeat for years 2014 to 2019
 2. The imported Excel Sheets have two Columns: Datum and Verbrauch, find the maximum value from Verbrauch column for each year. 'Datum' column indicates the date and 'Verbauch' column the consumption on this particular date.
