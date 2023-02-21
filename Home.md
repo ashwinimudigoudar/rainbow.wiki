@@ -1,5 +1,5 @@
 ## Python Programming for Water Resources Engineering and Research
-# Final Student Project: Automation of DVGW W300-1 compliant tank design
+# Student Project: Automation of DVGW W300-1 compliant tank design
 ![Water Tank](https://www.hrgreen.com/wp-content/uploads/2022/03/HRG-Pasadena-water_0855-scaled-1.jpg)
 > Image Courtesy
 [HR Green - Choosing right water storage community important decision](https://www.hrgreen.com/blog/choosing-right-water-storage-community-important-decision/)
