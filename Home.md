@@ -2,42 +2,24 @@
 # Final Student Project: Automation of DVGW W300-1 compliant tank design
 ![Water Tank](https://www.hrgreen.com/wp-content/uploads/2022/03/HRG-Pasadena-water_0855-scaled-1.jpg)
 
-### Background
+## Background
 
-### Goals
+## Goals
 
-### Requirements
+## Requirements
 
 As the demand of an area can change with time the needed volume of a water tank supplying this area may also change. Therefore, using past daily consumption data of the last couple of years as well as the hourly inflow and outflow of the water tank on a peak day a new needed volume should be determined.
 
-# Clown fish  Nemo
+## Python Coding
+### The code is divided into three parts, each one to calculate a criteria. At last, the water tank capacity is the summation of all three criteria. The software library Panda is used to import the excel data and to imported data is handled as a Dataframe, which in-turn uses Numpy.
 
-**Highlights**
- | Family      | Subfamily | Kingdom | Phylum |
- |-------------|:------------:|:------:|-------:|
- |Pomacentridae|Amphiprioninae|Animalia|Chordata|
- 
- **SOME INTRESTING FACTS**
- 1. Clownfish are endemic to the warmer waters.
- 2. They typically live at the bottom of shallow seas in sheltered reefs or in shallow lagoons.
- 3. They are omnivorous.
- 4. Clown fish are hermaphrodites.
- 5. Clown fish can stay as much as 10years.
- 6. Clownfish make up 40% of marine decorative commerce.
- 7. Percula clownfish introduces itself to the anemone by performing a dance.
- 8. Anemonefish are the best known example of fish that are able to live among the venomous
-   sea anemone tentacles, but several others occur, including juvenile threespot dascyllus, 
-   certain cardinalfish (such as Banggai cardinalfish), incognito (or anemone) goby, and  
-   juvenile painted greenling.
- 9. Anemonefish make up 43% of the global marine ornamental trade, and 25% of the global trade comes
- from fish bred in captivity while the majority is captured from the wild, accounting for decreased densities in exploited areas.  
- 
- **SIMILAR FISHES**
- 1. Orange Clownfish
- 2. Clark's Anemonefish
- 
-[VIDEOS LINKED](https://youtu.be/mlEZikvP9xg)
-
+_Calculation of Criteria-1:_
+https://github.com/DavidWAREM/Tank-Callculation/blob/74b91ba8ef6bdda234eab08cb95ee560278004be/Category.py#L18
+1. Import Raw Data from Excel Sheets using Pandas' Dataframe, Repeat for years 2014 to 2019
+2. The imported Excel Sheets have two Columns: Datum and Verbrauch, find the maximum value from Verbrauch column for each year. 'Datum' column indicates the date and 'Verbauch' column the consumption on this particular date.
+3. Create an Array of list with all Maximum water consumption from each year.
+4. Calculate maximum discharge in all these years, indicated as 'qdmax'
+5. The criteria-1 for capacity calculation shall be half of qdmax.
 
 > Reference
 [HR Green - Choosing right water storage community important decision](https://www.hrgreen.com/blog/choosing-right-water-storage-community-important-decision/)[1] 
